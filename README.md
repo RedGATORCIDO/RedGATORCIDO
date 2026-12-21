@@ -48,12 +48,31 @@
 - <img src="https://media.giphy.com/media/1Bek3O06EXr6YaBcLy/giphy.gif" width="30px">&nbsp;Fun-Fact: I've ***13 Reasons Why***▶️&nbsp;to live **Happy** & *Money* is a one of them...
 
 <hr>
+<hr>
 <p align="center">
-<img src="https://media.giphy.com/media/8UHRm5oY4k4FDxq5QG/giphy.gif" width="30px" alt="GitHub-Status"/>&nbsp;<i><b>GitHub Stats...</b></i><br>
-<img src="https://github-readme-stats.vercel.app/api?username=lostgirljourney&count_private=true&show_icons=true&theme=great-gatsby" alt="GitHub Status"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lostgirljourney&show_icons=true&layout=compact&theme=great-gatsby" alt="Most Used Languages"/><br>
-<img src="./photo_2026-12-21_16-27-58.jpg" width="320" alt="RedGATORCIDO"/>
+  <img src="https://media.giphy.com/media/8UHRm5oY4k4FDxq5QG/giphy.gif" width="30px" alt="GitHub-Status"/>&nbsp;<i><b>GitHub Stats...</b></i><br>
+  <img src="https://github-readme-stats.vercel.app/api?username=lostgirljourney&count_private=true&show_icons=true&theme=great-gatsby" alt="GitHub Status"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lostgirljourney&show_icons=true&layout=compact&theme=great-gatsby" alt="Most Used Languages"/>
 </p>
+
+<table align="center">
+  <tr>
+    <td><img src="./photo_2026-12-21_16-27-40.jpg" width="160" alt="Foto 1" /></td>
+    <td><img src="./photo_2026-12-21_16-27-58.jpg" width="160" alt="Foto 2" /></td>
+    <td><img src="./photo_2026-12-21_16-28-03.jpg" width="160" alt="Foto 3" /></td>
+    <td><img src="./photo_2026-12-21_16-28-07.jpg" width="160" alt="Foto 4" /></td>
+  </tr>
+  <tr>
+    <td><img src="./photo_2026-12-21_16-28-11.jpg" width="160" alt="Foto 5" /></td>
+    <td><img src="./photo_2026-12-21_16-28-15.jpg" width="160" alt="Foto 6" /></td>
+    <td><img src="./photo_2026-12-21_16-28-27.jpg" width="160" alt="Foto 7" /></td>
+    <td><img src="./photo_2026-12-21_16-28-31.jpg" width="160" alt="Foto 8" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="./photo_2026-12-21_16-28-35.jpg" width="220" alt="Foto 9" /></td>
+    <td colspan="2" align="center"><img src="./photo_2026-12-21_16-28-39.jpg" width="220" alt="Foto 10" /></td>
+  </tr>
+</table>
 
 <hr>
 
