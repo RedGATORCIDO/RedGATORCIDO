@@ -78,10 +78,6 @@
 
 <p align="center"> 
   <i><b>Profile Visitor Count...</b></i><br>
-  <img src="https://raw.githubusercontent.com/saadeghi/saadeghi/master/dino.gif" /><br>
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExemV3aWhlYnZkd2NjM3Rtbm52dzB3MmxsZHpmOG5qN290a2VvOWN0MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/iLnLU3LTagCRVp9C9g/giphy.gif" /><br>
   <img src="https://profile-counter.glitch.me/lostgirljourney/count.svg" />
 </p>
-
-<!-- can't stop myself from editing🤷... -->
-
-⭐️ From **Falguni Sarkar** ([@lostgirljourney](https://github.com/lostgirljourney))
